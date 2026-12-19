@@ -1,0 +1,121 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "view": "mobile",
+  "tag": "demo",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "consoleErrors": [],
+  "outbound": [],
+  "requestOrigins": {
+    "http://127.0.0.1:4173": 13
+  },
+  "http": 200,
+  "sigMode": "type",
+  "sigReadyText": "Signature ready — click on the page to place it.",
+  "geometry": {
+    "canvasWidth": 1224,
+    "canvasHeight": 1584,
+    "rectWidth": 300,
+    "rectHeight": 388.234375,
+    "rectLeft": 45,
+    "rectTop": 0
+  },
+  "click": {
+    "fx": 0.75,
+    "fy": 0.7,
+    "clickX": 270,
+    "clickY": 271.76406249999997
+  },
+  "clickMode": "DOM MouseEvent (off-viewport point)",
+  "previewImages": [
+    {
+      "left": "62.7451%",
+      "top": "66.9623%",
+      "width": "24.5098%",
+      "naturalWidth": 1000,
+      "naturalHeight": 300
+    }
+  ],
+  "badge": "Document uploads this session:\n0",
+  "downloadName": "placement-fixture-signed.pdf",
+  "downloadBytes": 24238,
+  "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+  "screenshot": "tests/.out/placement-demo-mobile.png",
+  "imageTransforms": [
+    {
+      "ctm": [
+        150,
+        0,
+        0,
+        45,
+        384,
+        216.65869119008335
+      ],
+      "parts": [
+        [
+          1,
+          0,
+          0,
+          1,
+          384,
+          216.65869119008335
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          150,
+          0,
+          0,
+          45,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "context": "q\n1 0 0 1 384 216.65869119008335 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+    }
+  ],
+  "outputPageSize": {
+    "width": 612,
+    "height": 792
+  },
+  "expectedCenterPt": {
+    "x": 459,
+    "y": 237.60000000000002,
+    "widthPt": 150
+  },
+  "actualCentersPt": [
+    {
+      "x": 459,
+      "y": 239.15869119008335,
+      "widthPt": 150,
+      "heightPt": 45
+    }
+  ],
+  "offsetPt": {
+    "dx": 0,
+    "dy": 1.6
+  },
+  "driftPctOfPage": {
+    "x": 0,
+    "y": 0.2
+  },
+  "displayScale": 0.2451,
+  "previewWidthPct": 24.5098,
+  "correctWidthPct": 24.5098
+}

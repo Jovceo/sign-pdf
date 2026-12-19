@@ -1,0 +1,64 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "tag": "demo",
+  "at": "2026-12-19T13:14:36.311Z",
+  "fixtureBase": "http://127.0.0.1:37344",
+  "tiers": [
+    {
+      "tier": "1.26MB/2p",
+      "fixture": "size-probe-1mb.pdf",
+      "fixtureBytes": 1318613,
+      "blob": 1320593,
+      "editor": 267,
+      "ink": 267,
+      "built": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "error": null,
+      "counter": 0,
+      "console": [
+        "PAGEERR Uncaught "
+      ]
+    },
+    {
+      "tier": "12.55MB/8p",
+      "fixture": "size-probe-10mb.pdf",
+      "fixtureBytes": 13167234,
+      "blob": 13167542,
+      "editor": 265,
+      "ink": 265,
+      "built": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "error": null,
+      "counter": 0,
+      "console": [
+        "PAGEERR Uncaught "
+      ]
+    },
+    {
+      "tier": "62.77MB/40p",
+      "fixture": "size-probe-50mb.pdf",
+      "fixtureBytes": 65825377,
+      "blob": 65816670,
+      "editor": 252,
+      "ink": 512,
+      "built": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "error": null,
+      "counter": 0,
+      "console": [
+        "PAGEERR Uncaught "
+      ]
+    },
+    {
+      "tier": "200p/0.15MB",
+      "fixture": "size-probe-200p.pdf",
+      "fixtureBytes": 155053,
+      "blob": 112635,
+      "editor": 254,
+      "ink": 254,
+      "built": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "error": null,
+      "counter": 0,
+      "console": [
+        "PAGEERR Uncaught "
+      ]
+    }
+  ]
+}

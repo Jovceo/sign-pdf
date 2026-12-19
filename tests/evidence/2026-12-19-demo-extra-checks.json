@@ -1,0 +1,47 @@
+{
+  "generated": "2026-12-19",
+  "target": "this repository's demo build (npm run build, static export), served on 127.0.0.1",
+  "browser": "Chromium 151.0.7922.34, headless, Playwright 1.62.0",
+  "note": "Run with one-off helper scripts that are not part of the repository. Each check started from a fresh browser context and waited for the page to finish loading before selecting a file.",
+  "checks": {
+    "offlineAfterLoad": {
+      "how": "Network switched off (emulated) after the page had loaded and before any file was selected; then open, type a signature, place it, download.",
+      "downloadBytes": 22874,
+      "imageObjectsInOutput": 2,
+      "imageObjectsNote": "the signature image plus its transparency mask; the original fixture contains none",
+      "successMessage": true,
+      "uploadCounter": 0,
+      "nonGetRequests": 0,
+      "pageErrors": 0
+    },
+    "fileNeedingAPassword": {
+      "opened": false,
+      "message": "This PDF is password-protected. Remove the password first, then sign it here."
+    },
+    "fileWithPermissionsPasswordOnly": {
+      "opened": true,
+      "downloadMessage": "This PDF is password-protected (encrypted), so the signed copy cannot be built. Remove the protection first, then sign it here."
+    },
+    "chineseText": {
+      "fixture": "a one-page PDF whose Chinese text is encoded with a CID-keyed font (UniGB-UCS2-H) and needs the CMap files pdf.js fetches at run time",
+      "darkPixelsOnFirstPage": 22209,
+      "totalPixelsOnFirstPage": 2002770,
+      "renderErrorShown": false,
+      "screenshot": "2026-12-19-demo-chinese-text-canvas.png"
+    },
+    "pageNavigation": {
+      "document": "200 pages",
+      "labelAfterTwoNextClicks": "Page 3 / 200",
+      "darkPixelsOnPage3": 93216,
+      "prevButtonEnabled": true
+    },
+    "downloadWithoutPlacement": {
+      "hint": "First tap the page to place your signature — then download."
+    },
+    "fileSelectedBeforePageScriptLoads": {
+      "how": "Script responses held back while a file was selected, then released. Control run: the same page, file selected after it had finished loading.",
+      "selectedEarly": { "editorAppeared": false, "dropZoneStillShown": true },
+      "selectedAfterLoad": { "editorAppeared": true, "dropZoneStillShown": false }
+    }
+  }
+}

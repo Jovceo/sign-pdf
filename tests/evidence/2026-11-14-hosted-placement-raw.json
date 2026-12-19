@@ -1,0 +1,1055 @@
+{
+  "generated": "2026-11-14 by scripts/sign-pdf-placement-probe.mjs (Chromium 155.0.8059.12)",
+  "reports": {
+    "before_online_desktop": {
+      "url": "https://ainosignup.com/tools/sign-pdf",
+      "view": "desktop",
+      "tag": "online",
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794609559762&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=12",
+          "postSize": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://ainosignup.com/cdn-cgi/rum?",
+          "postSize": 863
+        }
+      ],
+      "http": 200,
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 1224,
+        "canvasHeight": 1584,
+        "rectWidth": 774,
+        "rectHeight": 1001.640625,
+        "rectLeft": 333,
+        "rectTop": -52
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 913.5,
+        "clickY": 649.1484375
+      },
+      "clickMode": "real mouse",
+      "previewImages": [
+        {
+          "left": "62.6805%",
+          "top": "66.3087%",
+          "width": "24.5098%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 16805,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-online-desktop.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            215,
+            419
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              215,
+              419
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 215 419 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 612,
+        "height": 792
+      },
+      "expectedCenterPt": {
+        "x": 459,
+        "y": 237.60000000000002,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 290,
+          "y": 441.5,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": -169,
+        "dy": 203.9
+      },
+      "driftPctOfPage": {
+        "x": -27.6,
+        "y": 25.7
+      },
+      "displayScale": 0.6324,
+      "previewWidthPct": 24.5098,
+      "correctWidthPct": 24.5098
+    },
+    "before_online_mobile": {
+      "url": "https://ainosignup.com/tools/sign-pdf",
+      "view": "mobile",
+      "tag": "online",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794609632499&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=13",
+          "postSize": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://ainosignup.com/cdn-cgi/rum?",
+          "postSize": 857
+        }
+      ],
+      "http": 200,
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 1224,
+        "canvasHeight": 1584,
+        "rectWidth": 300,
+        "rectHeight": 388.234375,
+        "rectLeft": 45,
+        "rectTop": 0
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 270,
+        "clickY": 271.76406249999997
+      },
+      "clickMode": "DOM MouseEvent (off-viewport point)",
+      "previewImages": [
+        {
+          "left": "62.7451%",
+          "top": "66.1267%",
+          "width": "24.5098%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 16805,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-online-mobile.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            37.5,
+            634
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              37.5,
+              634
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 37.5 634 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 612,
+        "height": 792
+      },
+      "expectedCenterPt": {
+        "x": 459,
+        "y": 237.60000000000002,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 112.5,
+          "y": 656.5,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": -346.5,
+        "dy": 418.9
+      },
+      "driftPctOfPage": {
+        "x": -56.6,
+        "y": 52.9
+      },
+      "displayScale": 0.2451,
+      "previewWidthPct": 24.5098,
+      "correctWidthPct": 24.5098
+    },
+    "before_online_wide_page": {
+      "url": "https://ainosignup.com/tools/sign-pdf",
+      "view": "desktop",
+      "tag": "wide",
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://ainosignup.com/cdn-cgi/rum?",
+          "postSize": 847
+        },
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794609655105&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=17",
+          "postSize": 0
+        }
+      ],
+      "http": 200,
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 4096,
+        "canvasHeight": 585,
+        "rectWidth": 774,
+        "rectHeight": 110.53125,
+        "rectLeft": 333,
+        "rectTop": 292
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 913.5,
+        "clickY": 369.371875
+      },
+      "clickMode": "real mouse",
+      "previewImages": [
+        {
+          "left": "71.2733%",
+          "top": "68.5649%",
+          "width": "7.32422%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 17094,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-wide-desktop.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            215,
+            239
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              215,
+              239
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 215 239 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 2100,
+        "height": 300
+      },
+      "expectedCenterPt": {
+        "x": 1575,
+        "y": 90.00000000000001,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 290,
+          "y": 261.5,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": -1285,
+        "dy": 171.5
+      },
+      "driftPctOfPage": {
+        "x": -61.2,
+        "y": 57.2
+      },
+      "displayScale": 0.189,
+      "previewWidthPct": 7.32422,
+      "correctWidthPct": 7.1429
+    },
+    "before_online_interactions": {
+      "s1_afterType": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s1_afterClear": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s1_afterClick": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 1,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s2_newDoc": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s2_afterClickWithNoNewSignature": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 1,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s3_inkPixelsAfterSingleTap": 0,
+      "s3_afterUse": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": true,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Draw your signature in the box above first.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      }
+    },
+    "after_final_desktop": {
+      "url": "http://127.0.0.1:3212/tools/sign-pdf",
+      "view": "desktop",
+      "tag": "final",
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794615696827&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=15",
+          "postSize": 0
+        }
+      ],
+      "http": 200,
+      "sigMode": "type",
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 1224,
+        "canvasHeight": 1584,
+        "rectWidth": 774,
+        "rectHeight": 1001.640625,
+        "rectLeft": 333,
+        "rectTop": -52
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 913.5,
+        "clickY": 649.1484375
+      },
+      "clickMode": "real mouse",
+      "previewImages": [
+        {
+          "left": "62.6805%",
+          "top": "67.1443%",
+          "width": "24.5098%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 16835,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-final-desktop.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            383.60465116279073,
+            215.21736993994227
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              383.60465116279073,
+              215.21736993994227
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 383.60465116279073 215.21736993994227 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 612,
+        "height": 792
+      },
+      "expectedCenterPt": {
+        "x": 459,
+        "y": 237.60000000000002,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 458.60465116279073,
+          "y": 237.71736993994227,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": -0.4,
+        "dy": 0.1
+      },
+      "driftPctOfPage": {
+        "x": -0.1,
+        "y": 0
+      },
+      "displayScale": 0.6324,
+      "previewWidthPct": 24.5098,
+      "correctWidthPct": 24.5098
+    },
+    "after_final_mobile": {
+      "url": "http://127.0.0.1:3212/tools/sign-pdf",
+      "view": "mobile",
+      "tag": "final",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bc0h2v9247571187za208zd9247571187xf1&_p=1794615705658&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=",
+          "postSize": 0
+        }
+      ],
+      "http": 200,
+      "sigMode": "type",
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 1224,
+        "canvasHeight": 1584,
+        "rectWidth": 300,
+        "rectHeight": 388.234375,
+        "rectLeft": 45,
+        "rectTop": 0
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 270,
+        "clickY": 271.76406249999997
+      },
+      "clickMode": "DOM MouseEvent (off-viewport point)",
+      "previewImages": [
+        {
+          "left": "62.7451%",
+          "top": "66.9623%",
+          "width": "24.5098%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 16819,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-final-mobile.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            384,
+            216.65869119008335
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              384,
+              216.65869119008335
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 384 216.65869119008335 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 612,
+        "height": 792
+      },
+      "expectedCenterPt": {
+        "x": 459,
+        "y": 237.60000000000002,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 459,
+          "y": 239.15869119008335,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": 0,
+        "dy": 1.6
+      },
+      "driftPctOfPage": {
+        "x": 0,
+        "y": 0.2
+      },
+      "displayScale": 0.2451,
+      "previewWidthPct": 24.5098,
+      "correctWidthPct": 24.5098
+    },
+    "after_final_draw": {
+      "url": "http://127.0.0.1:3212/tools/sign-pdf",
+      "view": "desktop",
+      "tag": "final-draw",
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794615713308&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=39",
+          "postSize": 0
+        }
+      ],
+      "http": 200,
+      "sigMode": "draw",
+      "sigReadyText": "✓ Signature ready",
+      "geometry": {
+        "canvasWidth": 1224,
+        "canvasHeight": 1584,
+        "rectWidth": 774,
+        "rectHeight": 1001.640625,
+        "rectLeft": 333,
+        "rectTop": -52
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 913.5,
+        "clickY": 649.1484375
+      },
+      "clickMode": "real mouse",
+      "previewImages": [
+        {
+          "left": "62.6805%",
+          "top": "68.1259%",
+          "width": "24.5098%",
+          "naturalWidth": 764,
+          "naturalHeight": 150
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 5996,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-final-draw-desktop.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            29.450261780104714,
+            383.60465116279073,
+            222.99223904988992
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              383.60465116279073,
+              222.99223904988992
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              29.450261780104714,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 383.60465116279073 222.99223904988992 cm\n1 0 0 1 0 0 cm\n150 0 0 29.450261780104714 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 612,
+        "height": 792
+      },
+      "expectedCenterPt": {
+        "x": 459,
+        "y": 237.60000000000002,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 458.60465116279073,
+          "y": 237.71736993994227,
+          "widthPt": 150,
+          "heightPt": 29.450261780104714
+        }
+      ],
+      "offsetPt": {
+        "dx": -0.4,
+        "dy": 0.1
+      },
+      "driftPctOfPage": {
+        "x": -0.1,
+        "y": 0
+      },
+      "displayScale": 0.6324,
+      "previewWidthPct": 24.5098,
+      "correctWidthPct": 24.5098
+    },
+    "after_final_wide_page": {
+      "url": "http://127.0.0.1:3212/tools/sign-pdf",
+      "view": "desktop",
+      "tag": "final-wide",
+      "viewport": {
+        "width": 1440,
+        "height": 950
+      },
+      "consoleErrors": [],
+      "outbound": [
+        {
+          "method": "POST",
+          "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6bb1v9247571187za208zd9247571187xf1&_p=1794615729243&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=65",
+          "postSize": 0
+        }
+      ],
+      "http": 200,
+      "sigMode": "type",
+      "sigReadyText": "Signature ready — click on the page to place it.",
+      "geometry": {
+        "canvasWidth": 4096,
+        "canvasHeight": 585,
+        "rectWidth": 774,
+        "rectHeight": 110.53125,
+        "rectLeft": 333,
+        "rectTop": 292
+      },
+      "click": {
+        "fx": 0.75,
+        "fy": 0.7,
+        "clickX": 913.5,
+        "clickY": 369.371875
+      },
+      "clickMode": "real mouse",
+      "previewImages": [
+        {
+          "left": "71.364%",
+          "top": "62.1636%",
+          "width": "7.14286%",
+          "naturalWidth": 1000,
+          "naturalHeight": 300
+        }
+      ],
+      "badge": "Document uploads this session:\n0",
+      "downloadName": "tmp-sign-pdf-fixture-signed.pdf",
+      "downloadBytes": 17123,
+      "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+      "screenshot": ".tmp-sign-pdf-final-wide-desktop.png",
+      "imageTransforms": [
+        {
+          "ctm": [
+            150,
+            0,
+            0,
+            45,
+            1498.6434108527133,
+            68.50932994062764
+          ],
+          "parts": [
+            [
+              1,
+              0,
+              0,
+              1,
+              1498.6434108527133,
+              68.50932994062764
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              150,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "context": "q\n1 0 0 1 1498.6434108527133 68.50932994062764 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+        }
+      ],
+      "outputPageSize": {
+        "width": 2100,
+        "height": 300
+      },
+      "expectedCenterPt": {
+        "x": 1575,
+        "y": 90.00000000000001,
+        "widthPt": 150
+      },
+      "actualCentersPt": [
+        {
+          "x": 1573.6434108527133,
+          "y": 91.00932994062764,
+          "widthPt": 150,
+          "heightPt": 45
+        }
+      ],
+      "offsetPt": {
+        "dx": -1.4,
+        "dy": 1
+      },
+      "driftPctOfPage": {
+        "x": -0.1,
+        "y": 0.3
+      },
+      "displayScale": 0.189,
+      "previewWidthPct": 7.14286,
+      "correctWidthPct": 7.1429
+    },
+    "after_final_interactions": {
+      "s1_afterType": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s1_afterClear": {
+        "readyHint": false,
+        "createHint": true,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Create a signature above, then click on the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s1_afterClick": {
+        "readyHint": false,
+        "createHint": true,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Create a signature above, then click on the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s2_newDoc": {
+        "readyHint": false,
+        "createHint": true,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Create a signature above, then click on the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s2_afterClickWithNoNewSignature": {
+        "readyHint": false,
+        "createHint": true,
+        "readyButton": false,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Create a signature above, then click on the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      },
+      "s3_inkPixelsAfterSingleTap": 32,
+      "s3_afterUse": {
+        "readyHint": true,
+        "createHint": false,
+        "readyButton": true,
+        "sigImages": 0,
+        "messages": [
+          "Click anywhere on the page to place your signature. Click again to place another copy.",
+          "Signature ready — click on the page to place it.",
+          "Signature ready — now tap the page to place it.",
+          "The signing runs entirely inside your browser with JavaScript and pdf-lib, an open-source PDF library. Your document is read from your disk into browser memory, the signature is drawn on a canvas, and the signed file is assembled locally — no request in this flow ever carries your document. The live counter above the tool proves it while you sign: open your browser's DevTools (F12), open the Network tab, and watch it stay at zero.",
+          "Yes — draw with your finger. The signature pad takes touch input the same way it takes a mouse, and page scrolling is disabled over the pad so a stroke stays a stroke. (A physical-device pass is one of our pre-launch gates; until it runs, treat this line as verified by code and emulated touch, not by a handset.)",
+          "Often, but it depends on your jurisdiction and the document type — wills and notarized documents, for example, usually require a handwritten or certified signature. This tool creates a standard electronic signature, not a certified digital one. Nothing here is legal advice."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_copy_note": "Curated copy of the original report. All numbers are unchanged; free-text notes were shortened and one note unrelated to this tool was removed.",
+  "generated": "2026-11-15",
+  "target": "https://ainosignup.com/tools/sign-pdf (production build)",
+  "fixtures": {
+    "note": "reportlab-generated; image-heavy tiers use per-page unique noise JPEGs (incompressible) to defeat object dedup; 200p tier is text-only to isolate page-count from size",
+    "tiers": {
+      "1mb": "1.26 MB / 2 pages",
+      "10mb": "12.55 MB / 8 pages",
+      "50mb": "62.77 MB / 40 pages",
+      "200p": "0.15 MB / 200 pages"
+    }
+  },
+  "method_note": "File selection via DataTransfer injection instead of the OS file picker; parse, render, sign and download paths are identical. Not covered: the OS picker dialog itself.",
+  "results": [
+    {
+      "tier": "1.26MB/2p",
+      "editor_ms": 255,
+      "ink_ms": 1271,
+      "download": "event fired",
+      "signed_bytes": 1319484,
+      "counter": 0,
+      "console_errors": 0,
+      "notes": ""
+    },
+    {
+      "tier": "12.55MB/8p",
+      "editor_ms": 292,
+      "ink_ms": "milestone missed (sampling region on white margin) — render verified post-hoc: 328,581 dark px",
+      "download": "event fired",
+      "signed_bytes": 13164917,
+      "counter": 0,
+      "console_errors": 0,
+      "notes": ""
+    },
+    {
+      "tier": "62.77MB/40p",
+      "editor_ms": 256,
+      "ink_ms": 256,
+      "download": "event fired",
+      "signed_bytes": 65811828,
+      "counter": 0,
+      "console_errors": 0,
+      "notes": "signed output 62.8MB; pdf-lib rebuild completed within the download window"
+    },
+    {
+      "tier": "200p/0.15MB",
+      "editor_ms": 260,
+      "ink_ms": 260,
+      "download": "event fired",
+      "signed_bytes": 114639,
+      "counter": 0,
+      "console_errors": 0,
+      "notes": "page navigation smoke: Next x2 -> Page 3, Prev x2 -> Page 1, all rendered"
+    }
+  ],
+  "verdict": "No size wall up to 62.77MB/40 pages; no page-count wall up to 200 pages. All four tiers: parse+render+sign+place+download completed, upload counter 0 throughout. One benign empty PAGEERR per tier = synthetic-pointer setPointerCapture artifact (test harness, not tool code).",
+  "timing_caveat": "ink_ms is NOT comparable across tiers: tier 1 sampled the top-left region (text triggers it at 1271 ms), tiers 3 and 4 sampled the page centre (triggered in the same tick as the editor milestone) - found in review on 2026-11-16. editor_ms is comparable. The verdict rests on COMPLETION (full-canvas pixel analysis plus download bytes), not on the ink timings.",
+  "repro": "tests/size-probe.mjs plus fixtures from tests/mkfixtures.py (here tests/; originally scripts/sign-pdf-size-probe.mjs)"
+}
