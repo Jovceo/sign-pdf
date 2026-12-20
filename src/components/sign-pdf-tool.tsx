@@ -92,6 +92,9 @@ export function SignPdfTool() {
   const drawingRef = useRef(false);
   const pdfDocRef = useRef<unknown>(null); // pdf.js PDFDocumentProxy
   const fileRef = useRef<LoadedFile | null>(null);
+  // the native file input, so a file picked before the handlers were attached
+  // can be picked up on mount (see the effect after loadFile)
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
   const placementsRef = useRef<Placement[]>([]);
   const idRef = useRef(0);
   const renderTaskRef = useRef<{ cancel: () => void } | null>(null);
@@ -360,6 +363,20 @@ export function SignPdfTool() {
     },
     [renderPage, resetSignatureState],
   );
+
+  // A file picked BEFORE React attached the onChange handler (slow connection,
+  // fast user) used to be ignored without a word: nothing was listening, and
+  // the page just sat on the drop zone. The native input keeps that selection
+  // and survives hydration, so on mount we look at it and open what the user
+  // already chose. Reproduced on 2026-12-19 by holding back the script chunks.
+  useEffect(() => {
+    const input = fileInputRef.current;
+    if (!input) return;
+    const picked = input.files?.[0];
+    if (!picked) return;
+    input.value = "";
+    void loadFile(picked);
+  }, [loadFile]);
 
   const goToPage = useCallback(
     (index: number) => {
@@ -648,6 +665,7 @@ export function SignPdfTool() {
               <label className="mt-4 inline-flex cursor-pointer items-center rounded-full bg-slate-900 px-6 py-2.5 text-sm font-semibold text-white hover:bg-slate-700">
                 Select PDF file
                 <input
+                  ref={fileInputRef}
                   type="file"
                   accept="application/pdf,.pdf"
                   className="hidden"
