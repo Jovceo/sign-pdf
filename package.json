@@ -1,6 +1,6 @@
 {
   "name": "sign-pdf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Sign a PDF in the browser: draw or type a signature, place it, download. The file never leaves the device.",
   "license": "MIT",

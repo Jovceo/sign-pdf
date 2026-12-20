@@ -23,7 +23,7 @@ Sign a PDF in the browser: draw or type a signature, place it on the page, downl
 - Password-protected (encrypted) PDFs cannot be signed. If a file needs a password to open, the tool says so. If it opens without one because only a permissions password is set, the download step explains why it cannot be signed.
 - No form filling, no text editing, no page reordering. It places signatures and nothing else.
 - Large documents are slow, and the limit is the device's memory. See [TESTING.md](TESTING.md) for the sizes that were actually run.
-- A file picked in the first moment, before the page's script has loaded, is ignored without a message. Pick it again.
+- A file **dropped** onto the page before the page's script has loaded is not caught: the browser simply opens the PDF and leaves the page. A file picked with the file picker at that moment opens as soon as the script has loaded.
 - Browser coverage is narrow: Chromium on desktop, a mobile-sized viewport, and one Android phone. It has not been tested on iOS/Safari or Firefox.
 
 ## Privacy: what leaves the device

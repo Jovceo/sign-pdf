@@ -77,16 +77,31 @@ Reports: `evidence/2026-11-15-hosted-size-results.json`, `evidence/2026-12-19-de
 | PDF with Chinese text (CID-keyed font) | renders. Screenshot: `evidence/2026-12-19-demo-chinese-text-canvas.png` |
 | 200-page document, Next twice | "Page 3 / 200" is drawn, Prev is enabled |
 | Download before placing anything | "First tap the page to place your signature — then download." |
-| File selected before the page's script has loaded | **ignored, with no message.** Known quirk. |
+| File selected before the page's script has loaded | **ignored, with no message.** Found here and fixed on 2026-12-20, see the next section. |
 
 Report: `evidence/2026-12-19-demo-extra-checks.json`.
+
+## Files picked before the page's script has loaded (2026-12-20)
+
+The drop zone is server-rendered, so the file picker can be used before React has attached the input's handler. Until 2026-12-20 such a file was ignored without any message. The native input keeps the selection and survives hydration, so the component now looks at it when it mounts and opens what the user already chose.
+
+`tests/early-pick-probe.mjs` holds back the script chunks, selects a file meanwhile, lets the scripts through and waits up to 45 s for the editor. A control run selects the file after the page has loaded.
+
+| Build | File picked while the scripts were held back | Control run | Second document afterwards |
+|---|---|---|---|
+| Without the fix | editor never appeared (45 s), drop zone still shown | opens in 167 ms | not run |
+| With the fix | opens 479 ms after the scripts were released | opens in 141 ms | opens |
+
+Same probe, same Chromium 151.0.7922.34, one run each. Reports: `evidence/2026-12-20-early-pick/`. The four placement scenarios are unchanged by the fix.
+
+Not covered: a file dropped onto the page before the script has loaded. Nothing stops the browser's default behaviour there, which is to open the PDF and leave the page.
 
 ## Known gaps
 
 - No iOS/Safari and no Firefox testing.
 - The automated mobile runs use a 390×844 viewport and DOM events, not a real touch screen.
 - The on-device check covered opening, display, drawing and arming the signature, not the download.
-- A file selected before the page's script has loaded is silently ignored (reproduced on 2026-12-19 with script loading held back).
+- A file dropped onto the page before the page's script has loaded is not handled: the browser opens the PDF and leaves the page. The file-picker path has been handled since 2026-12-20.
 - No independent security audit.
 
 ## Re-running
@@ -111,6 +126,12 @@ node tests/placement-probe.mjs http://127.0.0.1:4173/ desktop my-run
 SIG_MODE=draw node tests/placement-probe.mjs http://127.0.0.1:4173/ desktop my-run-draw
 node tests/placement-probe.mjs http://127.0.0.1:4173/ mobile my-run
 PAGE_W=2100 PAGE_H=300 node tests/placement-probe.mjs http://127.0.0.1:4173/ desktop my-run-wide
+```
+
+File picked before the page's script has loaded (exits non-zero if the editor does not appear):
+
+```sh
+node tests/early-pick-probe.mjs http://127.0.0.1:4173/ my-run
 ```
 
 Size (opens a visible browser window; fixtures need Python 3 with `reportlab` and `pillow`):

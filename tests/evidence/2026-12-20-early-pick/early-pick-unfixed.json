@@ -1,0 +1,29 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "tag": "unfixed",
+  "at": "2026-12-20T12:25:03.628Z",
+  "browser": "151.0.7922.34",
+  "waitForEditorMs": 45000,
+  "earlyPick": {
+    "mode": "early",
+    "editorAppeared": false,
+    "msUntilEditor": 45013,
+    "pageLabel": null,
+    "dropZoneStillShown": true,
+    "uploadCounter": 0,
+    "nonGetRequests": 0,
+    "pageErrors": []
+  },
+  "afterLoad": {
+    "mode": "late",
+    "editorAppeared": true,
+    "msUntilEditor": 167,
+    "pageLabel": "Page 1 / 1",
+    "dropZoneStillShown": false,
+    "uploadCounter": 0,
+    "nonGetRequests": 0,
+    "pageErrors": [],
+    "secondDocumentOpens": true
+  },
+  "verdict": "FAIL"
+}
