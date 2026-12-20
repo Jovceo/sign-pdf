@@ -1,0 +1,135 @@
+{
+  "url": "https://ainosignup.com/tools/sign-pdf",
+  "view": "desktop",
+  "tag": "live-wide",
+  "viewport": {
+    "width": 1440,
+    "height": 950
+  },
+  "consoleErrors": [],
+  "outbound": [
+    {
+      "method": "POST",
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-ZMLTJF2M6K&gtm=45je6cg1v9247571187za208zd9247571187xf1&_p=1797770446857&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&",
+      "postSize": 0
+    },
+    {
+      "method": "POST",
+      "url": "https://ainosignup.com/cdn-cgi/rum?",
+      "postSize": 854
+    }
+  ],
+  "requestOrigins": {
+    "https://ainosignup.com": 47,
+    "https://www.googletagmanager.com": 1,
+    "https://static.cloudflareinsights.com": 1,
+    "https://www.google-analytics.com": 1
+  },
+  "http": 200,
+  "sigMode": "type",
+  "sigReadyText": "Signature ready — click on the page to place it.",
+  "geometry": {
+    "canvasWidth": 4096,
+    "canvasHeight": 585,
+    "rectWidth": 774,
+    "rectHeight": 110.53125,
+    "rectLeft": 333,
+    "rectTop": 336
+  },
+  "click": {
+    "fx": 0.75,
+    "fy": 0.7,
+    "clickX": 913.5,
+    "clickY": 413.371875
+  },
+  "clickMode": "real mouse",
+  "previewImages": [
+    {
+      "left": "71.364%",
+      "top": "62.1636%",
+      "width": "7.14286%",
+      "naturalWidth": 1000,
+      "naturalHeight": 300
+    }
+  ],
+  "badge": "Document uploads this session:\n0",
+  "downloadName": "placement-fixture-signed.pdf",
+  "downloadBytes": 24543,
+  "dlMessage": "Signed file built — check your downloads. Nothing was uploaded: the counter above stays at 0.",
+  "screenshot": "tests/.out/placement-live-wide-desktop.png",
+  "imageTransforms": [
+    {
+      "ctm": [
+        150,
+        0,
+        0,
+        45,
+        1498.6434108527133,
+        68.50932994062764
+      ],
+      "parts": [
+        [
+          1,
+          0,
+          0,
+          1,
+          1498.6434108527133,
+          68.50932994062764
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          150,
+          0,
+          0,
+          45,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "context": "q\n1 0 0 1 1498.6434108527133 68.50932994062764 cm\n1 0 0 1 0 0 cm\n150 0 0 45 0 0 cm\n1 0 0 1 0 0 cm\n"
+    }
+  ],
+  "outputPageSize": {
+    "width": 2100,
+    "height": 300
+  },
+  "expectedCenterPt": {
+    "x": 1575,
+    "y": 90.00000000000001,
+    "widthPt": 150
+  },
+  "actualCentersPt": [
+    {
+      "x": 1573.6434108527133,
+      "y": 91.00932994062764,
+      "widthPt": 150,
+      "heightPt": 45
+    }
+  ],
+  "offsetPt": {
+    "dx": -1.4,
+    "dy": 1
+  },
+  "driftPctOfPage": {
+    "x": -0.1,
+    "y": 0.3
+  },
+  "displayScale": 0.189,
+  "previewWidthPct": 7.14286,
+  "correctWidthPct": 7.1429
+}

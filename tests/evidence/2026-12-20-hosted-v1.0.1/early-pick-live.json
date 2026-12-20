@@ -1,0 +1,30 @@
+{
+  "url": "https://ainosignup.com/tools/sign-pdf",
+  "tag": "live",
+  "at": "2026-12-20T12:40:55.358Z",
+  "browser": "151.0.7922.34",
+  "waitForEditorMs": 45000,
+  "earlyPick": {
+    "mode": "early",
+    "editorAppeared": true,
+    "msUntilEditor": 3025,
+    "pageLabel": "Page 1 / 1",
+    "dropZoneStillShown": false,
+    "uploadCounter": 0,
+    "nonGetRequests": 2,
+    "pageErrors": [],
+    "secondDocumentOpens": true
+  },
+  "afterLoad": {
+    "mode": "late",
+    "editorAppeared": true,
+    "msUntilEditor": 128,
+    "pageLabel": "Page 1 / 1",
+    "dropZoneStillShown": false,
+    "uploadCounter": 0,
+    "nonGetRequests": 2,
+    "pageErrors": [],
+    "secondDocumentOpens": true
+  },
+  "verdict": "PASS"
+}

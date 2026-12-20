@@ -48,7 +48,7 @@ After the fix, on the hosted build (2026-11-14) and on this repository's demo bu
 
 The remaining fraction of a percent comes from integer rounding of mouse and canvas pixels.
 
-On the demo build (2026-12-19, Chromium 151.0.7922.34), all four runs also recorded: upload counter 0, no console errors, no request other than GET, and every request going to the page's own origin. Reports: `evidence/2026-12-19-demo-placement/`. The hosted runs, including the "before" ones: `evidence/2026-11-14-hosted-placement-raw.json`.
+On the demo build (2026-12-19, Chromium 151.0.7922.34), all four runs also recorded: upload counter 0, no console errors, no request other than GET, and every request going to the page's own origin. Reports: `evidence/2026-12-19-demo-placement/`. The same four runs were repeated on the hosted copy on 2026-12-20, right after version 1.0.1 went live: same offsets, counter 0, no console errors; the only requests that were not GET were the two analytics beacons. Reports: `evidence/2026-12-20-hosted-v1.0.1/`. The hosted runs, including the "before" ones: `evidence/2026-11-14-hosted-placement-raw.json`.
 
 ## Size (2026-11-15 hosted, 2026-12-19 demo)
 
@@ -93,6 +93,8 @@ The drop zone is server-rendered, so the file picker can be used before React ha
 | With the fix | opens 479 ms after the scripts were released | opens in 141 ms | opens |
 
 Same probe, same Chromium 151.0.7922.34, one run each. Reports: `evidence/2026-12-20-early-pick/`. The four placement scenarios are unchanged by the fix.
+
+Re-checked on the hosted copy right after version 1.0.1 went live there (2026-12-20): the early pick opened 3,025 ms after the scripts were released (the chunks and the worker come over a real network), the control run in 128 ms, and a second document opened normally. During each run the hosted page made two requests that are not GET: one to Google Analytics and one to the Cloudflare beacon described in the README. Reports: `evidence/2026-12-20-hosted-v1.0.1/`.
 
 Not covered: a file dropped onto the page before the script has loaded. Nothing stops the browser's default behaviour there, which is to open the PDF and leave the page.
 
